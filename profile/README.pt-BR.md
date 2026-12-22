@@ -5,12 +5,12 @@
 <br>
 <br>
 
-<p align="right"><a href="README.md">English</a> | <b>Português</b></p>
+<p align="left"><a href="README.md">English</a> | <b>Português</b></p>
 
 <br>
 <br>
 
-O **Anseris Team** é uma organização de desenvolvimento de software. Cada frente de trabalho tem o seu grupo, com os próprios repositórios e integrantes.
+O **Anseris Team** é uma organização de desenvolvimento de software. Cada frente de trabalho tem o seu grupo, com os próprios repositórios e integrantes, e o primeiro é o Anseris Den.
 
 <br>
 

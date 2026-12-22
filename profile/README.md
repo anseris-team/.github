@@ -5,12 +5,12 @@
 <br>
 <br>
 
-<p align="right"><b>English</b> | <a href="README.pt-BR.md">Português</a></p>
+<p align="left"><b>English</b> | <a href="README.pt-BR.md">Português</a></p>
 
 <br>
 <br>
 
-**Anseris Team** is a software development organization. Each line of work has its own group, with its own repositories and members.
+**Anseris Team** is a software development organization. Each line of work has its own group, with its own repositories and members, and the first one is Anseris Den.
 
 <br>
 
