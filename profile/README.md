@@ -1,6 +1,6 @@
 <br>
 
-<img src="logo.svg" alt="Anseris Team" width="560">
+<a href="https://etecvav26-1c2-03.github.io/en/"><img src="site.svg" alt="Anseris Team. Visit the website" width="100%"></a>
 
 <br>
 <br>
@@ -22,21 +22,9 @@
 
 ### Anseris Den
 
-Group of class 1C2 at ETEC Vasco Antonio Venchiarutti, in Jundiaí. Study portfolios and projects.
+Group of class 1C2 at ETEC Vasco Antonio Venchiarutti, in Jundiaí. Study portfolios, projects and the [code of the website](https://github.com/etecvav26-1C2-03/etecvav26-1C2-03.github.io).
 
 <br clear="left">
-<br>
-
----
-
-<br>
-
-### Website
-
-[etecvav26-1c2-03.github.io](https://etecvav26-1c2-03.github.io/)
-
-Presents Anseris Team and Anseris Den. The code is in the [`etecvav26-1C2-03.github.io`](https://github.com/etecvav26-1C2-03/etecvav26-1C2-03.github.io) repository.
-
 <br>
 
 ---

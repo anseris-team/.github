@@ -1,6 +1,6 @@
 <br>
 
-<img src="logo.svg" alt="Anseris Team" width="560">
+<a href="https://etecvav26-1c2-03.github.io/"><img src="site.pt-BR.svg" alt="Anseris Team. Visitar o site" width="100%"></a>
 
 <br>
 <br>
@@ -22,21 +22,9 @@ O **Anseris Team** é uma organização de desenvolvimento de software. Cada fre
 
 ### Anseris Den
 
-Grupo da turma 1C2 da ETEC Vasco Antonio Venchiarutti, em Jundiaí. Portfólios de estudo e projetos.
+Grupo da turma 1C2 da ETEC Vasco Antonio Venchiarutti, em Jundiaí. Portfólios de estudo, projetos e o [código do site](https://github.com/etecvav26-1C2-03/etecvav26-1C2-03.github.io).
 
 <br clear="left">
-<br>
-
----
-
-<br>
-
-### Site
-
-[etecvav26-1c2-03.github.io](https://etecvav26-1c2-03.github.io/)
-
-Apresenta a Anseris Team e o Anseris Den. O código está no repositório [`etecvav26-1C2-03.github.io`](https://github.com/etecvav26-1C2-03/etecvav26-1C2-03.github.io).
-
 <br>
 
 ---
